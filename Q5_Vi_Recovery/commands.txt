@@ -1,0 +1,10 @@
+mkdir Q5_Vi_Recovery
+cd Q5_Vi_Recovery
+
+touch report.md commands.txt explanation.md
+
+cat report.md
+
+vim sample.txt
+
+vim -r sample.txt

@@ -1,0 +1,15 @@
+mkdir Q1_Duplicate_Backup
+cd Q1_Duplicate_Backup
+mkdir submissions backup screenshots
+
+echo "Linux Assignment" > submissions/student1.txt
+cp submissions/student1.txt submissions/student2.txt
+echo "Operating Systems" > submissions/student3.txt
+echo "Shell Scripting" > submissions/student4.txt
+
+chmod +x duplicate_backup.sh
+./duplicate_backup.sh
+
+cat report.txt
+ls backup
+cat errors.log

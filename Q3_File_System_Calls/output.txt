@@ -1,0 +1,7 @@
+Employee records written successfully.
+Second employee updated successfully.
+
+Retrieved Record
+ID : 102
+Name : Bob
+Salary : 60000.00

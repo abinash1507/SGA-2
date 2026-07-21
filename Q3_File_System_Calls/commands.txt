@@ -1,0 +1,18 @@
+mkdir Q3_File_System_Calls
+cd Q3_File_System_Calls
+This command creates a dedicated folder for Question 3 and initializes the required files. Keeping everything organized makes the GitHub repository easier to review.
+
+gcc employee_records.c -o employee_records
+This command compiles the C source file into an executable named employee_records.
+
+./employee_records
+This command executes the program. It creates the employee file, writes records, updates one record, and retrieves it for verification.
+
+ls -l employees.dat
+This command verifies that the binary file was successfully created.
+
+./employee_records > output.txt
+This command redirects the program output into output.txt for submission.
+
+cat output.txt
+Displays the contents of output.txt to verify successful execution.

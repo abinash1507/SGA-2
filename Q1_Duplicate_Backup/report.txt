@@ -1,0 +1,8 @@
+student1.txt backed up successfully
+student2.txt is Duplicate of student1.txt
+student3.txt backed up successfully
+student4.txt backed up successfully
+
+Files Processed : 4
+Duplicates      : 1
+Backed Up       : 3

@@ -1,0 +1,22 @@
+mkdir Q4_Log_Monitor
+cd Q4_Log_Monitor
+
+cat > system.log << EOF
+INFO: Server started
+INFO: Database connected
+ERROR: Failed to connect to API
+WARNING: High memory usage
+INFO: User logged in
+ERROR: Disk space low
+EOF
+
+cat system.log
+
+tail -f system.log 2>/dev/null | grep "ERROR" >> error_report.txt
+
+echo "INFO: Backup completed" >> system.log
+echo "ERROR: Authentication failed" >> system.log
+echo "WARNING: CPU temperature high" >> system.log
+echo "ERROR: Network timeout" >> system.log
+
+cat error_report.txt

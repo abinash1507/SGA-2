@@ -1,0 +1,15 @@
+mkdir Q2_Process_Management
+cd Q2_Process_Management
+This command creates a separate folder for Question 2 and initializes all required files. Organizing files this way makes the GitHub repository easy to navigate.
+
+gcc process_manager.c -o process_manager
+gcc compiles the source code into an executable named process_manager. If there are any syntax errors, the compiler displays them.
+
+./process_manager
+This command executes the program. The parent process creates two child processes, monitors them, terminates the unresponsive child, and waits for both children to finish.
+
+./process_manager > output.txt
+This command runs the program and redirects its standard output to output.txt. This file can be included in the GitHub repository as evidence of successful execution.
+
+cat output.txt
+cat displays the contents of the output file so you can verify that the program executed correctly.

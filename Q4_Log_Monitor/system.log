@@ -1,0 +1,13 @@
+INFO: Server started
+INFO: Database connected
+ERROR: Failed to connect to API
+WARNING: High memory usage
+INFO: User logged in
+ERROR: Disk space low
+
+ERROR: Authentication failed
+ERROR: Network timeout
+INFO: Backup completed
+ERROR: Authentication failed
+WARNING: CPU temperature high
+ERROR: Network timeout
